@@ -1,0 +1,51 @@
+/* Global styles for RTL/LTR transitions */
+body.direction-transition * {
+  transition: all 0.2s ease-in-out !important;
+}
+
+/* RTL specific adjustments */
+[dir="rtl"] {
+  text-align: right;
+}
+
+[dir="rtl"] .MuiDrawer-paper {
+  border-left: 1px solid rgba(0, 0, 0, 0.12);
+  border-right: none;
+}
+
+[dir="rtl"] .MuiListItemButton-root {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .MuiListItemIcon-root {
+  order: 1;
+}
+
+[dir="rtl"] .MuiListItemText-root {
+  order: 0;
+}
+
+/* LTR specific adjustments */
+[dir="ltr"] {
+  text-align: left;
+}
+
+[dir="ltr"] .MuiDrawer-paper {
+  border-right: 1px solid rgba(0, 0, 0, 0.12);
+  border-left: none;
+}
+
+[dir="ltr"] .MuiListItemText-root {
+  order: 1;
+}
+
+/* Smooth transitions for all elements */
+* {
+  transition: margin 0.2s ease-in-out, padding 0.2s ease-in-out, border 0.2s ease-in-out;
+}
+
+
+
+
+
+
